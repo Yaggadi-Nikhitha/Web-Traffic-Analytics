@@ -1,0 +1,12 @@
+UserID,Page,TimeSpent,SessionDuration,Clicks,ExitPage
+1,Home,30,300,5,No
+1,Products,60,300,5,No
+1,Checkout,210,300,5,Yes
+2,Home,20,100,2,Yes
+3,Home,25,200,4,No
+3,Products,50,200,4,Yes
+4,Home,15,80,1,Yes
+5,Home,40,250,6,No
+5,Products,70,250,6,No
+5,Cart,60,250,6,Yes
+6,Home,10,50,1,Yes
